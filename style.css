@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #f0f8ff, #e0f7fa);
+    color: #333;
+    line-height: 1.6;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+    background: #0e6ba8;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    animation: slideDown 1s ease-in-out;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+.logo span {
+    color: #f8e71c;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+.services {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.services h1 {
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+.service-box {
+    background: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.service-box:hover {
+    transform: scale(1.03);
+}
+
+.consultation {
+    text-align: center;
+    margin-top: 40px;
+}
+.whatsapp-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.whatsapp-btn:hover {
+    background-color: #128c7e;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0e6ba8;
+    color: white;
+    position: relative;
+}
